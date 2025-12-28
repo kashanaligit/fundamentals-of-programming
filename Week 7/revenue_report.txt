@@ -1,0 +1,6 @@
+Product,Total Revenue
+Laptop generated 6002.50 euros in revenue.
+Monitor generated 3000.00 euros in revenue.
+Keyboard generated 3419.55 euros in revenue.
+Mouse generated 2000.00 euros in revenue.
+Webcam generated 555.00 euros in revenue.
